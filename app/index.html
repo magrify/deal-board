@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Board: Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday 2026 deals, checked Nov 28, 2026. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-row">
+    <div>
+      <p class="brand">DEAL BOARD</p>
+      <h1>Black Friday deals, checked by hand</h1>
+      <p class="sub">Every price below was read at the store or in a named deals source on Nov 28, 2026. No invented prices, no fake list prices.</p>
+    </div>
+    <div class="head-stats" id="head-stats"></div>
+  </div>
+</header>
+
+<section class="controls wrap" aria-label="Search and filters">
+  <label class="search-box">
+    <span>Search deals</span>
+    <input id="search" type="search" placeholder="Try TV, AirPods, LEGO, washer..." autocomplete="off">
+  </label>
+  <label>
+    <span>Category</span>
+    <select id="filter-category"></select>
+  </label>
+  <label>
+    <span>Store</span>
+    <select id="filter-store"></select>
+  </label>
+  <label>
+    <span>Min. discount</span>
+    <select id="filter-discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+      <option value="60">60% off or more</option>
+    </select>
+  </label>
+  <label>
+    <span>Sort by</span>
+    <select id="sort-by">
+      <option value="discount">Biggest discount</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price-low">Price: low to high</option>
+      <option value="price-high">Price: high to low</option>
+    </select>
+  </label>
+  <button id="clear-filters" type="button">Clear all</button>
+</section>
+
+<main class="wrap">
+  <p id="result-count" class="result-count" role="status"></p>
+  <div id="deal-grid" class="deal-grid"></div>
+  <p id="empty-state" class="empty-state" hidden>No deals match that mix. Lower the minimum discount or clear the search.</p>
+</main>
+
+<footer class="wrap site-foot">
+  <p>Prices checked Nov 28, 2026. Prices move fast during Black Friday weekend, so confirm the live price at the store before you pay. A store link opens that store's own page for the product.</p>
+  <p>Verdicts: <strong>Strong deal</strong> means a deep cut at or near the best price reported this season. <strong>Good price</strong> means a solid cut worth taking. <strong>Routine sale</strong> means a modest cut that often comes back.</p>
+</footer>
+</body>
+</html>
